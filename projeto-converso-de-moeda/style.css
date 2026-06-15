@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;  
+    outline:none;
+}
+body{
+    background-color: #045162;}
+    
+.logo{
+    width: 300px;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+}
+.principal{
+    width: 375px;
+    border-radius: 20px;
+    background-color: #e6e3df;
+    margin: auto;
+    padding: 44px 24px 23px;
+}
+#seta{
+    width: 35px;
+    height: 50px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+label{
+    color: #777777;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 18px;
+}
+strong{
+    color: black;
+}
+select , input{
+    border: 1px solid #BBBBBB;
+    border-radius: 4px;
+    width: 100%;
+    height: 48px;
+    background-color: #FFFFFF;
+    margin-bottom: 24px;
+    appearance: none;
+    padding-left: 18px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+    input[type=number]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+    #converter{
+        width: 100%;
+        height: 48px;
+        background-color: #045162;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-weight: 700;
+        cursor: pointer;
+        font-size: 18px;
+    }
+    #converter:hover{
+        opacity: 0.8;
+        cursor: pointer;
+    }
+    #converter:active{
+        opacity: 0.6;
+    }
+    #tudo{
+        margin-top: 36px;
+        border: 1px solid #045162;
+        border-radius: 20px;
+        display: flex;
+        padding: 12px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo-moedas{
+        width: 44px;
+        height: 44px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+    }
+    .moedas{
+        color: #777777;
+        font-weight: 400;
+        line-height: 18px;  
+        font-size: 14px;
+    }
+    .converter-moeda{
+        color: rgba(85, 85, 85, 1);
+        line-height: 18px;
+        font-size: 20px;
+        font-weight: 700;
+    }
+    
